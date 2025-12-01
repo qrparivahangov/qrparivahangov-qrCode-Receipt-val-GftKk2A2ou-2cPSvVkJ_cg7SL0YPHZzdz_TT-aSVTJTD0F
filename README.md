@@ -1,0 +1,1 @@
+# qrparivahangov-qrCode-Receipt-val-GftKk2A2ou-2cPSvVkJ_cg7SL0YPHZzdz_TT-aSVTJTD0F
